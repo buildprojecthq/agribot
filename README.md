@@ -48,7 +48,6 @@ A multi-functional, Bluetooth-controlled agricultural mobile robot engineered fo
 +----------------------------------------------------------------------------------+
 |                           NATIVE ANDROID COMPANION APP                            |
 |   [ Auto-Connect HC-05 ]    [ Centered D-Pad Steering ]    [ Tool Actuation Toggles]
-|                       [ Built by buildproject.in ]                               |
 +----------------------------------------------------------------------------------+
                                          |
                                 (Bluetooth SPP / UART 9600)
@@ -169,7 +168,6 @@ Commands are transmitted over Bluetooth SPP at **9600 baud, 8-N-1**:
 * **Auto Bluetooth Management:** Automatically checks permissions, turns on Bluetooth, discovers the paired **`HC-05`** module, and connects instantly on launch.
 * **Touch-and-Hold Steering:** Intuitive D-Pad controls where holding down an arrow drives the robot and releasing instantly stops.
 * **Pixel-Perfect Obsidian UI:** Modern high-contrast dark theme with centered button geometry and haptic feedback.
-* **Direct Web Integration:** Footer includes an interactive link to [`https://buildproject.in/`](https://buildproject.in/).
 
 ---
 
